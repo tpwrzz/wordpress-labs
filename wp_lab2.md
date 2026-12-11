@@ -13,7 +13,7 @@
 Создание сайта
 ![alt text](/wp_lab2_img/image-2.png)
 
-TFY2KxP*hv%AUaI@#x
+
 
 LogIn
 ![alt text](/wp_lab2_img/image-3.png)
